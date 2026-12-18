@@ -55,8 +55,8 @@ O monitoramento do projeto opera sob arquitetura bimodal, diferenciando o tráfe
 #### 1. Funil de Intenção Direta (Cutt.ly Regular API)
 Métricas rastreadas via links encurtados distribuídos nas campanhas ativas de WhatsApp:
 * 📄 **Adesão ao Material Escrito (PDF):** <!-- CLICKS_PDF_START -->**5**<!-- CLICKS_PDF_END --> download/confirmação (`cutt.ly/edu-ok`).
-* 🎬 **Acessos ao Vídeo Mestre Consolidado (141s):** <!-- CLICKS_VIDEO_START -->**25**<!-- CLICKS_VIDEO_END --> acessos direcionados (`cutt.ly/mini-guia-edu`).
-* 🕒 **Última sincronização:** <!-- DATE_START -->(Atualizado em 17/12/2026 às 18:38)<!-- DATE_END -->
+* 🎬 **Acessos ao Vídeo Mestre Consolidado (141s):** <!-- CLICKS_VIDEO_START -->**26**<!-- CLICKS_VIDEO_END --> acessos direcionados (`cutt.ly/mini-guia-edu`).
+* 🕒 **Última sincronização:** <!-- DATE_START -->(Atualizado em 18/12/2026 às 00:15)<!-- DATE_END -->
 
 #### 2. Alcance e Retenção Audiovisual (YouTube Data API v3 & Studio)
 Distribuição multicanal composta por 1 Vídeo Mestre integrador e 4 Microvídeos atômicos (Shorts):
